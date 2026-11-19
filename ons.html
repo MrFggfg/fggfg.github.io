@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Moja aplikacja</title>
+
+    <script src="https://unpkg.com/onsenui/js/onsenui.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/onsenui/css/onsenui.css">
+</head>
+<body>
+
+    <h2>Powitanie</h2>
+
+    <ons-input
+        id="imie"
+        placeholder="Wpisz imię"
+        modifier="underbar">
+    </ons-input>
+
+    <ons-button onclick="powitaj()">
+        Przywitaj
+    </ons-button>
+
+    <p id="wynik"></p>
+
+    <hr>
+
+    <h2>Licznik</h2>
+
+    <h1 id="liczba">0</h1>
+
+    <ons-button onclick="dodaj()">
+        Dodaj 1
+    </ons-button>
+
+    <hr>
+
+    <h2>Ukrywanie tekstu</h2>
+
+    <ons-switch id="przelacznik" onchange="zmienTekst()"></ons-switch>
+
+    <p id="tekst">BOOOOOOOOOOOO!</p>
+
+    <script>
+        let licznik = 0;
+
+        function powitaj() {
+            let imie = document.getElementById("imie").value;
+            document.getElementById("wynik").innerHTML = "Witaj " + imie;
+        }
+
+        function dodaj() {
+            licznik++;
+            document.getElementById("liczba").innerHTML = licznik;
+        }
+
+        function zmienTekst() {
+            let przelacznik = document.getElementById("przelacznik");
+            let tekst = document.getElementById("tekst");
+
+            if (przelacznik.checked) {
+                tekst.style.display = "block";
+            } else {
+                tekst.style.display = "none";
+            }
+        }
+
+    </script>
+
+</body>
+</html>
