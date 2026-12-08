@@ -1,0 +1,9 @@
+{
+  "imie": "Michal",
+  "nazwisko": "Kowalski",
+  "wiek": 22,
+  "kierunek": "Informatyka",
+  "uczelnia": "UWB",
+  "semestr": 4,
+  "email": "michal@example.com"
+}
